@@ -1,0 +1,407 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  font-size: 14px;
+  line-height: 1.6;
+  color: black;
+}
+
+img {
+  display: block;
+}
+
+span,
+a {
+  display: block;
+}
+
+.hero {
+  margin-top: 100px;
+}
+
+.container {
+  width: 75%;
+  margin: auto;
+}
+
+.hero-content {
+  float: left;
+  width: 45%;
+  line-height: 1.2;
+}
+
+.image-hero {
+  float: left;
+  width: 45%;
+  margin-left: 110px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+}
+
+.hero-content p {
+  padding-block: 40px;
+  font-size: 20px;
+  width: 600px;
+  line-height: 1.6;
+  color: oklch(0.446 0.03 256.802);
+}
+
+.primary {
+  background-color: black;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.secondery {
+  background-color: white;
+  padding-inline: 25px;
+  padding-block: 20px;
+  border-radius: 10px;
+  margin-left: 12px;
+  border: 1px solid oklch(0.872 0.01 258.338);
+}
+
+.primary a {
+  text-decoration: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+}
+.secondery a {
+  text-decoration: none;
+  color: oklch(0.373 0.034 259.733);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.image-hero img {
+  width: 400px;
+  border-radius: 15px;
+}
+.clear-fix {
+  clear: both;
+}
+
+.why-choose-us {
+  margin-top: 100px;
+}
+
+.title h2 {
+  text-align: center;
+  font-size: 35px;
+}
+.title p {
+  text-align: center;
+  font-size: 20px;
+  padding-block: 10px;
+  width: 720px;
+  margin-left: 220px;
+  color: oklch(0.446 0.03 256.802);
+  margin-bottom: 40px;
+}
+
+.card1,
+.card2,
+.card3 {
+  display: inline-block;
+  float: left;
+  width: 25%;
+  height: 200px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  margin-right: 30px;
+}
+
+.card1 {
+  background-color: oklch(0.932 0.032 255.585);
+  border: 1px solid oklch(0.882 0.059 254.128);
+}
+.card2 {
+  background-color: oklch(0.95 0.052 163.051);
+  border: 1px solid oklch(0.905 0.093 164.15);
+  margin-inline: 20px;
+}
+
+.card3 {
+  background-color: oklch(0.946 0.033 307.174);
+  border: 1px solid oklch(0.902 0.063 306.703);
+}
+
+.icon1,
+.icon2,
+.icon3 {
+  width: 35px;
+  margin: 0 auto 30px auto;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.icon1 {
+  background-color: #2563eb;
+}
+.icon2 {
+  background-color: #059669;
+}
+.icon3 {
+  background-color: #9333ea;
+}
+.inner1,
+.inner2,
+.inner3 {
+  width: 20px;
+  height: 20px;
+  background: white;
+  margin: auto;
+  padding: 6px;
+}
+
+.inner1 {
+  border-radius: 8px;
+}
+.inner2 {
+  border-radius: 50%;
+}
+.inner3 {
+  border-radius: 5px;
+}
+.benefit-cards {
+  margin-bottom: 80px;
+}
+.benefit-cards h3 {
+  text-align: center;
+  font-size: 20px;
+}
+
+.benefit-cards p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: oklch(0.373 0.034 259.733);
+  text-align: center;
+}
+.content {
+  width: 40%;
+  float: left;
+  margin-bottom: 200px;
+}
+
+.image img {
+  width: 50%;
+  border-radius: 10px;
+  float: left;
+  margin-right: 50px;
+}
+.content h3 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+.content h4 {
+  font-size: 20px;
+}
+.content p {
+  color: oklch(0.446 0.03 256.802);
+}
+
+.benefit-item {
+  padding-left: 6px;
+  border-left: 4px solid black;
+  margin-bottom: 20px;
+}
+.avatar1 img {
+  width: 20%;
+  border-radius: 50%;
+  float: left;
+  margin-right: 10px;
+}
+.avatar1 p {
+  color: oklch(0.373 0.034 259.733);
+}
+.avatar-1-content p {
+  padding-bottom: 30px;
+}
+.avatar2 img {
+  width: 20%;
+  border-radius: 50%;
+  float: left;
+  margin-right: 10px;
+}
+.avatar2 p {
+  color: oklch(0.373 0.034 259.733);
+}
+.avatar-2-content p {
+  padding-bottom: 30px;
+}
+.avatar3 img {
+  width: 20%;
+  border-radius: 50%;
+  float: left;
+  margin-right: 10px;
+}
+.avatar3 p {
+  color: oklch(0.373 0.034 259.733);
+}
+.avatar-3-content p {
+  padding-bottom: 30px;
+}
+.statistics {
+  width: 100%;
+  background-color: oklch(0.968 0.007 247.896);
+  border-radius: 16px;
+  margin-top: 70px;
+  margin-bottom: 130px;
+  float: left;
+}
+.stat {
+  width: 20%;
+  text-align: center;
+  padding: 20px;
+  display: inline-block;
+}
+.stat h4 {
+  font-size: 36px;
+  font-weight: 700;
+}
+.stat p {
+  color: oklch(0.446 0.03 256.802);
+}
+.form {
+  background-color: oklch(0.985 0.002 247.839);
+  padding: 50px;
+  border-radius: 15px;
+  margin-inline: 120px;
+  margin-bottom: 80px;
+
+}
+
+.first-name{
+float: left;
+  width: 47%;
+  margin-right: 6%;
+}
+.last-name {
+ float: left;
+  width: 47%;
+}
+label {
+  display: block;
+  font-weight: 600;
+  color:  oklch(0.373 0.034 259.733);
+  font-size: 17px;
+  padding-bottom: 10px;
+ 
+}
+input,select {
+   width: 100%;
+  height: 30px;
+  border-radius: 10px;
+  border: 1px solid #d3d3d3;
+  height: 70px;
+  padding-left: 20px;
+  background-color: #f8f9fa;
+  font-size: 18px;
+}
+
+.form-group,
+.email,
+.phone,
+.membership,
+.fitness-goals {
+ padding-bottom: 30px;
+}
+.button-form button {
+  background-color: black;
+  color: white;
+  border-radius: 6px;
+  width: 90%;
+  display: block;
+  margin: auto;
+  padding: 10px;
+  font-size: 20px;
+}
+.button-form p {
+  color: oklch(0.446 0.03 256.802);
+  text-align: center;
+  font-size: 14px;
+  padding-top: 10px;
+  margin-bottom: 100px;
+}
+.footer {
+  background-color: oklch(0.21 0.034 264.665);
+  padding: 60px 80px 30px;
+}
+
+.content-footer a {
+  text-decoration: none;
+  color: oklch(0.707 0.022 261.325);
+}
+.content-footer h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+}
+.content-footer h4 {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+.content-footer p {
+  color: oklch(0.707 0.022 261.325);
+  margin-bottom: 24px;
+  font-size: 18px;
+}
+.Link1 ul li {
+  display: inline-block;
+  margin-right: 16px;
+  list-style-type: none;
+}
+.Link2 {
+  margin-inline: 40px;
+}
+.Link2 ul {
+  list-style-type: none;
+}
+.Link2 li {
+  line-height: 2;
+}
+
+.Link1,
+.Link2,
+.Link3 {
+  display: inline-block;
+  width: 30%;
+  vertical-align: top;
+}
+
+.Link3 h5 {
+  color: oklch(0.707 0.022 261.325);
+}
+.Link3 p {
+  margin-bottom: 20px;
+}
+
+.copyright {
+  border-top: 1px solid oklch(0.373 0.034 259.733);
+  padding-top: 24px;
+  margin-top: 40px;
+}
+.text {
+  float: left;
+}
+.text p {
+  font-size: 14px;
+  color: oklch(0.551 0.027 264.364);
+}
+.privacy {
+  float: right;
+}
+.privacy a {
+  display: inline-block;
+  text-decoration: none;
+  margin-left: 24px;
+}
